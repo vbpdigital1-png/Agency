@@ -22,6 +22,16 @@ Each project gets its own folder in `projects/`.
 | `.claude/hooks/guard.py` | Asks you before risky actions, whatever an agent decides |
 | `docs/teams.md` | All 14 teams, and which are ready |
 
+## Your dashboard
+
+`projects/dashboard/dashboard.html` shows what needs you, your projects and your teams. It is a snapshot, not live. The Orchestrator remakes it when something changes; just ask "Show me my dashboard". To make it yourself:
+
+```bash
+python3 projects/dashboard/build.py
+```
+
+The page itself is not saved to GitHub.
+
 ## The safety check
 
 It asks before pushing, publishing, deleting, sending data, opening password files, using Sellbird, or using a connected app for anything except reading. It needs Python 3; without it, those tools are blocked.
