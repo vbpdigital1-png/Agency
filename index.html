@@ -1,0 +1,177 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>AI agency plan</title>
+<meta name="claude:search" content="A plan for running a marketing agency with AI agent teams, opening on a clickable mock-up of the agency dashboard. The reader tries the approval queue, work board, client, growth and team views, then reads what each team does, who approves what, and an eight-week rollout. White, black and signal red. Also an operating plan, org chart or agency command centre.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#0b0b0b,#f4f4f4);--mut:light-dark(#5c5c5c,#a9a9a9);--line:light-dark(#d9d9d9,#343434);--soft:light-dark(#f3f3f3,#1b1b1b);--red:light-dark(#d50029,#ff4d68);--fill:#d50029}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,5vw,68px) max(16px,calc((100% - 1200px)/2),4vw)}
+.band>*{max-width:1200px}
+h1,h2,h3,.num{font-stretch:112%;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,50px);max-width:20ch}h2{font-size:clamp(26px,3.2vw,38px);max-width:24ch}h3{font-size:19px}
+p{margin:12px 0 0;max-width:68ch}.mut{color:var(--mut)}small,.s{font-size:14px}
+a{color:inherit}code{font-size:.9em;overflow-wrap:anywhere}
+button{font:inherit;font-weight:600;color:inherit;background:none;border:1px solid var(--line);min-height:44px;padding:8px 16px;cursor:pointer;border-radius:3px}
+button:hover{border-color:var(--ink)}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+button.go{background:var(--fill);border-color:var(--fill);color:#fff}
+.scroll{overflow-x:auto}nav.scroll{display:flex;gap:24px;border-block:1px solid var(--line);padding:0 max(16px,calc((100% - 1200px)/2),4vw);background:var(--bg)}
+nav a{flex:none;padding:12px 0;text-decoration:none;font-weight:600;font-size:15px}nav a:hover{text-decoration:underline}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:3}}
+#top{padding-bottom:24px;border-top:10px solid var(--ink)}
+.note{border:2px solid var(--red);padding:14px 18px;margin-top:20px;max-width:none}
+/* mock */
+#dash{padding-top:20px}
+.app{border:2px solid var(--ink);background:var(--bg)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;background:#0b0b0b;color:#fff;padding:0 18px}
+.bar b{font-stretch:112%;font-size:18px;padding:12px 0}
+.tabs{display:flex;overflow-x:auto}.tabs button{border:0;border-bottom:4px solid transparent;border-radius:0;flex:none;padding:8px 14px}
+.tabs button[aria-selected=true]{border-color:#ff4d68}.tabs i{font-style:normal;background:var(--fill);border-radius:9px;padding:1px 7px;margin-left:6px;font-size:13px}
+.view{padding:20px 18px 24px;min-height:520px}
+.q{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px}
+.big{font-size:clamp(56px,8vw,96px);line-height:.9;color:var(--red)}
+.q ul,.col ul{list-style:none;margin:16px 0 0;padding:0}
+.q li button{width:100%;text-align:left;border:0;border-top:1px solid var(--line);border-radius:0;padding:10px 8px;font-weight:400}
+.q li button b{display:block}.q li button[aria-pressed=true]{background:var(--soft);box-shadow:inset 0 0 0 2px var(--ink)}
+.doc{background:var(--soft);padding:20px;display:flex;flex-direction:column}.doc blockquote{margin:16px 0;padding:16px;background:var(--bg);white-space:pre-line}
+.doc dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;margin:0 0 16px;font-size:15px}.doc dt{color:var(--mut)}.doc dd{margin:0}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.say{min-height:44px;display:flex;align-items:center;gap:12px;font-size:15px;margin-top:12px}.say button{min-height:36px;padding:4px 12px}
+.cols{display:grid;grid-template-columns:repeat(5,minmax(170px,1fr));gap:14px}
+.col h3{font-size:16px;border-top:4px solid var(--ink);padding-top:8px}.col.you h3{border-color:var(--red);color:var(--red)}
+.col li{background:var(--soft);padding:10px 12px;margin-bottom:8px;font-size:15px;line-height:1.35}.col li span{display:block;color:var(--mut);font-size:13px;margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.chips [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+table{border-collapse:collapse;width:100%}th{text-align:left;font-size:14px;color:var(--mut);font-weight:600}th,td{padding:12px 14px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.m{height:10px;background:var(--line);margin-top:8px}.m i{display:block;height:100%;background:var(--ink)}
+.f{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:center;margin-bottom:8px}.f div{height:40px;display:flex;align-items:center;gap:10px}.f i{display:block;height:100%;background:var(--ink);min-width:3px}.f b{font-size:22px}
+.crew{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:20px}.crew h3{border-top:4px solid var(--ink);padding-top:8px;font-size:17px}.crew p{margin:6px 0 0;font-size:15px;display:flex;justify-content:space-between;gap:10px}.crew em{font-style:normal;color:var(--mut)}
+/* plan */
+.team{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,4fr);gap:8px 32px;border-top:2px solid var(--ink);padding:20px 0}.team p{margin:0}.team p+p{margin-top:8px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr));gap:18px;margin-top:28px;padding:0;list-style:none}
+.steps li{border-top:8px solid var(--ink);padding-top:10px;font-size:15px}.steps b{display:block;font-size:18px}.steps .r{border-color:var(--red)}
+.dark{background:#0b0b0b;color:#fff;--line:#444;--mut:#b5b5b5;--ink:#fff;--red:#ff4d68}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:32px 48px;margin-top:28px}
+.wk{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1fr);gap:8px 32px;border-top:2px solid var(--ink);padding:18px 0}.wk p{margin:0}.wk .num{font-size:26px}
+pre{background:var(--soft);padding:16px;overflow-x:auto;font-size:14px;margin:12px 0}
+ol.ask{padding-left:22px;max-width:75ch}ol.ask li{margin-top:12px;padding-left:6px}
+@media(max-width:760px){.q,.team,.wk{grid-template-columns:minmax(0,1fr)}.f{grid-template-columns:104px minmax(0,1fr)}
+.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-size:13px;color:var(--mut)}}
+</style></head><body>
+<header class="band" id="top"><h1>Agents do the work, people approve it</h1>
+<p>Run the agency as eight small teams built from 27 agents, sharing one job board. You and your staff mainly work from one screen: the list of things waiting for a decision. Start with one client and three teams, and add the rest as the work proves good.</p>
+<p class="note"><b>Your linked file isn't in this plan yet.</b> The link needs your Claude login, so it couldn't be opened. This version assumes a digital marketing agency offering content, SEO, social, web and ads. Attach the file and the plan can be matched to it.</p></header>
+<nav class="scroll" aria-label="Sections"><a href="#dash">Dashboard</a><a href="#teams">Teams</a><a href="#flow">How a job moves</a><a href="#rules">Approvals</a><a href="#repos">The three repos</a><a href="#build">Build</a><a href="#rollout">Rollout</a><a href="#questions">Questions</a></nav>
+
+<section class="band" id="dash"><div class="app"><div class="bar"><b>Agency desk</b><div class="tabs" role="tablist" id="tabs"></div></div><div class="view" id="view" role="tabpanel"></div></div>
+<p class="s mut">A working mock-up: click the tabs, approve something, send something back. Clients, work and numbers are all sample data. Red always means a person is needed.</p></section>
+
+<section class="band" id="teams"><h2>Eight teams, each with a named person in charge</h2><p>One person can own several teams. What matters is that every team has somebody who answers for its work.</p><div id="tl" style="margin-top:28px"></div></section>
+
+<section class="band dark" id="flow"><h2>Every job takes the same six steps</h2><ol class="steps">
+<li><b>Brief</b>Chief of Staff turns a request into a job: client, goal, deadline, and what "done" means.</li>
+<li><b>Research</b>Agent-Reach gathers sources. Every claim keeps its link.</li>
+<li><b>Make</b>One specialist owns the job. Others help, but one name is on it.</li>
+<li><b>Check</b>A different agent tests it against the brief, the brand rules and the sources.</li>
+<li class="r"><b>Approve</b>A person says yes, or sends it back with a reason.</li>
+<li><b>Deliver</b>Only now does it get published or sent. Results feed the next brief.</li></ol>
+<p>After two failed checks, the job stops and goes to its human owner. Otherwise agents can loop and burn through your usage without getting closer. Reasons for sending work back are saved to that client's rules, so the same mistake shouldn't return.</p></section>
+
+<section class="band" id="rules"><h2>Who approves what</h2><div style="margin-top:20px"><table class="stack"><thead><tr><th>Action</th><th>Who approves</th><th>Can it be automatic later?</th></tr></thead><tbody id="rl"></tbody></table></div></section>
+
+<section class="band" id="repos" style="background:var(--soft)"><h2>What each repo gives you, and what it doesn't</h2><div class="two">
+<div><h3>agency-agents: the staff</h3><p>284 agent roles written as instruction files, under an MIT licence. This plan uses 27.</p><p><b>What's missing:</b> no schedule, no client memory and no dashboard. You build those.</p><p><b>Fix first:</b> 17 of the 27 set no limit on tools, so in Claude Code they can use anything you have connected. Give each one a short allowed list.</p><p><b>Rewrite one:</b> Reality Checker is written for testing websites. It needs a version for copy, ads and reports.</p></div>
+<div><h3>Agent-Reach: the eyes</h3><p>Lets agents read the web, YouTube, GitHub, Reddit, LinkedIn jobs and more. Read-only, MIT licence.</p><p><b>What's missing:</b> it doesn't post anything. X, Facebook and Instagram are marked experimental and can break at any time.</p><p><b>Take care:</b> platforms may restrict accounts used for automation, and its own guide says to use a secondary account. Never use a client's login. Start with web and YouTube, which need none.</p><p><b>Install from GitHub only.</b> The package with the same name on PyPI is a different project.</p></div>
+<div><h3>Sellbird: the salesperson</h3><p>Finds companies, writes cold emails, sends them once approved and drafts answers to replies. It has its own dashboard and approval queue.</p><p><b>Use it for your own agency first.</b> It sells one offer at a time. Support for several is on its roadmap, so doing outreach for clients means a separate install for each.</p><p><b>Email approvals stay there.</b> Its agent key can't approve or send, by design. Your dashboard shows the count and links across.</p><p><b>Licence:</b> AGPL. If you change its code and let clients use it online, you must offer them your changed source. Keep it separate and unmodified.</p></div></div></section>
+
+<section class="band" id="build"><h2>Build a thin layer, not a new platform</h2><div class="two">
+<div><h3>Four parts to build</h3><p><b>Client folders.</b> Brand voice, offer, audience, banned claims, past feedback. Agents read only the folder of the client they're working for.</p><p><b>Job board.</b> A database with clients, jobs, runs, approvals and results. Supabase suits this.</p><p><b>Runner.</b> Picks up a job, starts the right agent and saves the result. Needs a computer that stays on.</p><p><b>Dashboard.</b> The five screens above, reading from the job board.</p></div>
+<div><h3>How they connect</h3><p>Sellbird can announce four events: new lead, reply, meeting booked and stage changed. Those fill the Growth screen.</p><p><b>Put the approval lock in code.</b> The part that publishes should hold the passwords and refuse any job without a recorded approval. An instruction telling an agent "don't publish" is not a lock.</p><p><b>Watch the allowance.</b> Sellbird shares your Claude plan's limits with your own work. Budget separately for scheduled client work, and set a cap per job.</p></div>
+<div><h3>Install the 27</h3><p>All 27 names were checked against the installer in a dry run. Save the list as <code>team.txt</code> in the agency-agents folder, then run the command.</p><button id="cp1">Copy the list</button> <button id="cp2">Copy the command</button><pre id="cmd">./scripts/install.sh --tool claude-code --agents-file team.txt</pre><details><summary>Show the list</summary><pre id="lst"></pre></details></div></div></section>
+
+<section class="band" id="rollout"><h2>Eight weeks, one client at a time</h2><p>Buy the sending domain in week 1. Sellbird's guide calls for two to four weeks of warm-up before real volume, so that sets the pace for outreach.</p><div id="rw" style="margin-top:28px"></div></section>
+
+<section class="band dark" id="questions"><h2>Five answers would firm this up</h2><ol class="ask">
+<li><b>What do you sell?</b> Any service you don't offer drops its team.</li>
+<li><b>Who is on staff?</b> Every team needs a human owner, and approvals pile up if it's always you.</li>
+<li><b>Which client goes first?</b> Pick a friendly one with regular, repeatable work.</li>
+<li><b>Where do you and your prospects operate?</b> Cold email rules differ by country. Germany, for example, wants consent first, even for business email.</li>
+<li><b>What do you already use?</b> Your current project tool, CRM and ad accounts decide what the dashboard connects to.</li></ol></section>
+
+<script>{
+const $=i=>document.getElementById(i),
+esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const teams=[
+['Command','Agency owner','Turns requests into jobs, sets priorities and chases anything stuck. Writes your morning summary.',['Chief of Staff','Senior Project Manager'],'Jobs, deadlines, daily summary'],
+['Growth','Whoever takes sales calls','Finds and contacts new clients for the agency, then prepares the proposal after the call.',['Outbound Strategist','Offer & Lead Gen Strategist','Proposal Strategist'],'Booked calls, proposals','Plus Sellbird, which does the finding, writing and sending.'],
+['Research','Strategist or account lead','Studies the client\'s market, competitors and customers before anyone writes a word.',['Trend Researcher','Research Synthesist'],'Sourced research briefs','Plus Agent-Reach, which does the reading.'],
+['Content and SEO','Editor or content lead','Plans the month, then writes articles, posts and email campaigns.',['SEO Specialist','Content Creator','Social Media Strategist','Email Marketing Strategist'],'Calendar, articles, posts, emails'],
+['Creative and web','Designer','Holds the brand rules. Designs and builds landing pages, and writes image prompts.',['Brand Guardian','UI Designer','Image Prompt Engineer','Frontend Developer'],'Landing pages, visuals, brand rules'],
+['Paid media','Ads manager','Audits accounts, plans campaigns, writes ads and checks that tracking works. Recommends spend but never changes it.',['Paid Media Auditor','PPC Campaign Strategist','Paid Social Strategist','Ad Creative Strategist','Tracking & Measurement Specialist'],'Audits, campaign plans, ad copy'],
+['Client success','Account manager','Turns meetings into actions, writes the monthly report and spots unhappy clients early.',['Customer Success Manager','Analytics Reporter','Meeting Notes Specialist'],'Monthly reports, action lists'],
+['Quality and finance','Operations lead','Checks work from every other team, and never checks its own. Tracks hours, costs and margin per client.',['Reality Checker','Evidence Collector','Legal Compliance Checker','Finance Tracker'],'Pass or fail notes, margin per client']];
+$('tl').innerHTML=teams.map(t=>`<div class="team"><div><h3>${t[0]}</h3><p class="s mut">Owner: ${t[1]}</p></div><div><p>${t[2]}</p><p><b>Hands over:</b> ${t[4]}</p></div><div><p class="s">${t[3].map(esc).join(', ')}</p>${t[5]?`<p class="s"><b>${t[5]}</b></p>`:''}</div></div>`).join('');
+$('rl').innerHTML=[['Research, drafts, internal notes','Nobody','Already automatic'],['Publishing posts, articles or pages','Account lead','Yes, per client, after 20 approvals in a row with no edits'],['Cold emails and replies','Sales owner, inside Sellbird','First emails perhaps. Keep replies manual'],['Ad budgets and going live','Ads manager, plus the client for increases','No'],['Client reports and messages','Account manager','No'],['Prices, proposals, contracts, invoices','Agency owner','No']].map(r=>`<tr>${r.map((c,i)=>`<td data-l="${['Action','Who approves','Automatic later?'][i]}">${i?c:`<b>${c}</b>`}</td>`).join('')}</tr>`).join('');
+$('rw').innerHTML=[['Week 1','Install the 27 agents and limit their tools. Write the first client\'s folder. Buy the sending domain and start warm-up.','Move on when an agent can describe the client\'s brand and offer correctly.'],
+['Week 2','Run Research, Content and Quality by hand in Claude Code for one client. No dashboard yet.','Move on when most drafts are approved after one round of changes.'],
+['Weeks 3–4','Build the job board, the runner, and the Today and Work screens. Train Sellbird on your site and review its first drafts.','Move on when nothing can publish without a recorded approval. Test this by trying.'],
+['Weeks 5–6','Add Creative, Paid media and Client success. Bring on two more clients and the Clients screen. Start sending once Sellbird\'s check says READY.','Move on when each client\'s work stays in its own folder and reports match the source numbers.'],
+['Weeks 7–8','Add the Growth and Team screens. Put recurring jobs on a schedule. Review time, cost and margin per client.','Then decide which job types have earned automatic publishing.']].map(r=>`<div class="wk"><div class="num">${r[0]}</div><p>${r[1]}</p><p class="mut">${r[2]}</p></div>`).join('');
+const ids=`specialized-chief-of-staff
+project-manager-senior
+sales-outbound-strategist
+sales-offer-lead-gen-strategist
+sales-proposal-strategist
+product-trend-researcher
+research-synthesist
+marketing-seo-specialist
+marketing-content-creator
+marketing-social-media-strategist
+marketing-email-strategist
+design-brand-guardian
+design-ui-designer
+design-image-prompt-engineer
+engineering-frontend-developer
+paid-media-auditor
+paid-media-ppc-strategist
+paid-media-paid-social-strategist
+paid-media-creative-strategist
+paid-media-tracking-specialist
+customer-success-manager
+support-analytics-reporter
+project-management-meeting-notes-specialist
+testing-reality-checker
+testing-evidence-collector
+support-legal-compliance-checker
+support-finance-tracker`;$('lst').textContent=ids;
+const copy=(b,t)=>$(b).onclick=async e=>{const o=e.target.textContent;try{await navigator.clipboard.writeText(t);e.target.textContent='Copied'}catch{e.target.textContent='Select the text to copy'}setTimeout(()=>$(b).textContent=o,1600)};
+copy('cp1',ids);copy('cp2',$('cmd').textContent);
+
+/* mock */
+const cl=[['Harbor Dental','SEO, content',9,12,'Tue 29 Dec','On track'],['Northside Roofing','Ads, landing pages',5,10,'Mon 28 Dec','Behind on ad copy'],['Fern & Fold','Social, email',14,16,'Thu 24 Dec','On track'],['Pike Street Gym','Social, ads',6,8,'Wed 30 Dec','On track']];
+let jobs=[
+{t:'Landing page for winter repairs',c:1,a:'Frontend Developer',s:3,k:'Passed on phone and desktop. Form tested.',w:'Publishes to the live site',b:'Leak today? We\'ll be on your roof tomorrow.\n\nFree inspection across the north side. Written quote the same day.'},
+{t:'Raise search ads from $40 to $55 a day',c:1,a:'PPC Campaign Strategist',s:3,k:'Conversion tracking confirmed working.',w:'Adds up to $15 a day. The client must agree too',b:'"Emergency roof repair" ran out of budget before 3pm on five of the last seven days, and it brings your cheapest leads.\n\nRecommendation: raise the cap for 14 days, then review.'},
+{t:'December report',c:0,a:'Analytics Reporter',s:3,k:'All figures match the source accounts.',w:'Goes to the client by email',b:'Bookings from search rose from 31 to 38 this month. The new whitening page brought in 5 of the extra 7.\n\nNext: a page for emergency appointments.'},
+{t:'Christmas Eve post',c:2,a:'Social Media Strategist',s:3,k:'Fits the brand voice. Opening hours need confirming.',w:'Goes on Instagram on 24 Dec at 9:00',b:'Last-minute gift? The shop is open until 2 today.\n\nWe\'ll wrap it, you take the credit.'},
+{t:'4 cold emails to dental practices',c:-1,a:'Sellbird',s:3,sb:1,k:'Addresses verified.',w:'Approved in Sellbird, not here',b:'Four first emails are waiting. Each one shows why that person was chosen.'},
+{t:'Article: how long do veneers last?',c:0,a:'Content Creator',s:2},{t:'New year membership ads',c:3,a:'Ad Creative Strategist',s:2},
+{t:'Competitor review, north side',c:1,a:'Trend Researcher',s:1},{t:'January calendar',c:2,a:'Social Media Strategist',s:1},{t:'Emergency appointments page',c:0,a:'UI Designer',s:1},
+{t:'Welcome email series',c:2,a:'Email Marketing Strategist',s:0},{t:'Class timetable posts',c:3,a:'Content Creator',s:0},
+{t:'Ad account audit',c:3,a:'Paid Media Auditor',s:4},{t:'Gift guide email',c:2,a:'Email Marketing Strategist',s:4}];
+let tab='Today',sel=0,fil=-2,last=null;const T=['Today','Work','Clients','Growth','Team'],cn=i=>i<0?'Our agency':cl[i][0],need=()=>jobs.filter(j=>j.s===3);
+const V={
+Today(){const n=need(),j=jobs[sel]?.s===3?jobs[sel]:n[0];sel=jobs.indexOf(j);
+return `<div class="q"><div><div class="num big">${n.length}</div><h3>${n.length===1?'thing needs':'things need'} you</h3><ul>${n.map(x=>`<li><button data-sel="${jobs.indexOf(x)}" aria-pressed="${x===j}"><b>${esc(x.t)}</b><span class="s mut">${esc(cn(x.c))}</span></button></li>`).join('')}</ul></div>
+<div class="doc">${j?`<h3>${esc(j.t)}</h3><blockquote>${esc(j.b)}</blockquote><dl><dt>Made by</dt><dd>${esc(j.a)}</dd><dt>Check</dt><dd>${esc(j.k)}</dd><dt>If approved</dt><dd>${esc(j.w)}</dd></dl><div class="act">${j.sb?'<button data-tab="Growth">See outreach</button>':'<button class="go" data-do="4">Approve</button><button data-do="1">Send back</button>'}</div>`:'<h3>Nothing is waiting</h3><p>The teams are working. New items appear here once they pass a check.</p>'}</div></div>`},
+Work(){return `<div class="chips">${[-2,-1,0,1,2,3].map(i=>`<button data-fil="${i}" aria-pressed="${fil===i}">${i===-2?'All':esc(cn(i))}</button>`).join('')}</div><div class="scroll"><div class="cols">${['Briefed','Being made','Being checked','Needs you','Delivered'].map((h,s)=>{const l=jobs.filter(j=>j.s===s&&(fil===-2||j.c===fil));return `<div class="col ${s===3?'you':''}"><h3>${h} (${l.length})</h3><ul>${l.map(j=>`<li>${esc(j.t)}<span>${esc(cn(j.c))}, ${esc(j.a)}</span></li>`).join('')}</ul></div>`}).join('')}</div></div>`},
+Clients(){return `<table class="stack"><thead><tr><th>Client</th><th>Delivered this month</th><th>Next due</th><th>Waiting for you</th><th>Status</th></tr></thead><tbody>${cl.map((c,i)=>{const d=c[2]+jobs.filter(j=>j.c===i&&j.ok).length,w=need().filter(j=>j.c===i).length;return `<tr><td><b>${esc(c[0])}</b><br><span class="s mut">${c[1]}</span></td><td data-l="Delivered this month">${d} of ${c[3]}<div class="m"><i style="width:${d/c[3]*100}%"></i></div></td><td data-l="Next due">${c[4]}</td><td data-l="Waiting for you"><b style="color:${w?'var(--red)':'inherit'}">${w}</b></td><td data-l="Status">${c[5]}</td></tr>`}).join('')}</tbody></table>`},
+Growth(){const f=[['Companies found',420],['Good fit',130],['Emailed',96],['Replied',9],['Calls booked',3],['Clients won',1]];return `<h3 style="margin-bottom:18px">New business in the last 30 days</h3>${f.map(x=>`<div class="f"><span>${x[0]}</span><div><i style="width:${x[1]/420*82}%"></i><b>${x[1]}</b></div></div>`).join('')}<div class="doc" style="margin-top:22px"><h3>4 emails wait in Sellbird</h3><p>In the real dashboard, a button here opens Sellbird, where you read and approve each one.</p></div>`},
+Team(){return `<div class="crew">${teams.map(t=>`<div><h3>${t[0]}</h3>${t[3].map(a=>{const m=jobs.filter(j=>j.a===a),w=m.find(j=>j.s===1);return `<p><span>${esc(a)}</span><em>${w?'Working':m.some(j=>j.s===2)?'In check':m.some(j=>j.s===3)?'Waiting for you':m.some(j=>j.s===0)?'Next up':'Free'}</em></p>`}).join('')}</div>`).join('')}</div>`}};
+const draw=()=>{const n=need().length;$('tabs').innerHTML=T.map(t=>`<button role="tab" id="t-${t}" data-tab="${t}" aria-controls="view" aria-selected="${t===tab}">${t}${t==='Today'&&n?`<i>${n}</i>`:''}</button>`).join('');
+$('view').innerHTML=V[tab]()+(last&&tab==='Today'?`<div class="say" role="status">${last.j.s===4?'Approved':'Sent back'}: ${esc(last.j.t)} <button data-undo="1">Undo</button></div>`:'')};
+document.querySelector('.app').onclick=e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;let id=null;
+if(d.tab){tab=d.tab;id='t-'+tab}else if(d.sel)sel=+d.sel;else if(d.fil)fil=+d.fil;else if(d.do){const j=jobs[sel];j.s=+d.do;j.ok=j.s===4;last={j,i:sel}}else if(d.undo){last.j.s=3;last.j.ok=false;sel=last.i;last=null}
+draw();const q=id?$(id):d.sel?document.querySelector(`[data-sel="${d.sel}"]`):d.fil?document.querySelector(`[data-fil="${d.fil}"]`):d.do?document.querySelector('[data-undo]'):document.querySelector('.doc .go');q?.focus({preventScroll:true})};
+draw();
+}</script></body></html>
