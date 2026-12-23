@@ -21,4 +21,4 @@
 
 Finance and legal agents are not licensed professionals. Use them to understand and prepare, and see a real one before signing, filing taxes or investing serious money.
 
-The dashboard comes after the core five have been used on a real project. It will have five screens: Home, Projects, Teams, Ideas and Money. Projects and "Needs you" will read from the `STATUS.md` files.
+The dashboard is the first project. Version 1 has three screens: Home, Projects and Teams. Ideas and Money come later. It reads the table above, so keep its three columns and use only Ready, Next or Later as the status.

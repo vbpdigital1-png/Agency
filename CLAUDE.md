@@ -49,7 +49,9 @@ Say exactly what will happen and where. A yes covers that one action, not later 
 
 ## Keep the work
 
-- Keep `STATUS.md` current: what is done, what is next, what is waiting for the user. Update it after each step.
+- Only you write `STATUS.md`. Follow the format in `projects/README.md` exactly, because the dashboard reads it. Update it after each step.
+- Just before you start an agent, add its `Working` line. Remove the line as soon as it finishes or fails. Take times from `date -u`, never from memory.
+- If `projects/dashboard/build.py` exists, run it after every status change to remake the user's dashboard page.
 - When the user asks "what needs me?", read every `projects/*/STATUS.md` and list only the decisions waiting.
 - Cloud sessions are temporary. At the end of a piece of work, offer to commit and push it.
 - **This repository may be public.** Before committing, check for personal details, passwords, contracts and financial information. Keep those out, and tell the user.
