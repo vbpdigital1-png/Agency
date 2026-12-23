@@ -1,6 +1,6 @@
 # Third-party notices
 
-These agents in `.claude/agents/` are adapted from [agency-agents](https://github.com/msitarzewski/agency-agents) (commit b279797): `research-synthesist`, `trend-researcher`, `frontend-developer`, `rapid-prototyper`, `ui-designer`, `seo-specialist`, `test-automation-engineer`, `minimal-change-engineer`. House rules, descriptions and tool limits were added.
+These agents in `.claude/agents/` are adapted from [agency-agents](https://github.com/msitarzewski/agency-agents) (commit b279797): `research-synthesist`, `trend-researcher`, `frontend-developer`, `rapid-prototyper`, `ui-designer`, `seo-specialist`, `test-automation-engineer`, `minimal-change-engineer`, `software-architect`, `backend-architect`, `code-reviewer`, `brand-guardian`, `image-prompt-engineer`, `appsec-engineer`, `ai-generated-code-auditor`, `secrets-credential-engineer`, `automation-governance-architect`, `mcp-builder`. House rules, descriptions and tool limits were added.
 
 MIT License
 

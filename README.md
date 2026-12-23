@@ -18,7 +18,7 @@ Each project gets its own folder in `projects/`.
 | File | What it does |
 |---|---|
 | `CLAUDE.md` | The Orchestrator: how it picks agents, and what it must ask you first |
-| `.claude/agents/` | The 13 agents in the Planner, Researcher, Web and Tester teams |
+| `.claude/agents/` | The 28 agents in the nine teams that are ready |
 | `.claude/hooks/guard.py` | Asks you before risky actions, whatever an agent decides |
 | `docs/teams.md` | All 14 teams, and which are ready |
 
@@ -34,7 +34,7 @@ The page itself is not saved to GitHub.
 
 ## The safety check
 
-It asks before pushing, publishing, deleting, sending data, opening password files, using Sellbird, or using a connected app for anything except reading. It needs Python 3; without it, those tools are blocked.
+It asks before pushing, publishing, deleting, sending data, scanning a system, scheduling something, running an automation for real, opening password files, using Sellbird, or using a connected app for anything except reading. It needs Python 3; without it, those tools are blocked.
 
 It is a strong safety net, not a perfect wall: a script can hide what it does. Don't connect bank or trading accounts to agents you leave unattended.
 

@@ -1,17 +1,18 @@
 # Dashboard
 
 Stage: Launch
-State: Active
-Updated: 2026-12-23 14:46 UTC
-Next: Open the page on your computer
+State: Finished
+Updated: 2026-12-23 14:49 UTC
+Next: Nothing
 
 Working:
 - none
 
 Needs you:
-- 2026-12-23 | Open dashboard.html and say if it works?
+- none
 
 Done:
+- 2026-12-23 | Works on your computer
 - 2026-12-23 | Tested and fixed
 - 2026-12-23 | Page built
 - 2026-12-23 | New look approved

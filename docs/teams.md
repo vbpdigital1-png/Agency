@@ -9,15 +9,15 @@
 | Researcher and scraper | Ready | Research Synthesist, Trend Researcher ★, Scraper (new) |
 | Web developers | Ready | Frontend Developer, Rapid Prototyper, UI Designer ★, SEO Specialist ★ |
 | Testers and problem solvers | Ready | Reality Checker (new), Evidence Collector (new), Test Automation Engineer, Minimal Change Engineer |
-| Software developers | Next | Software Architect, Backend Architect, Mobile App Builder, Code Reviewer |
-| Designers and animators | Next | Brand Guardian, UI Designer ★, Image Prompt Engineer, Short-Video Editing Coach, Animator (new) |
-| Cyber security | Next | AppSec Engineer, AI-Generated Code Security Auditor, Secrets & Credential Engineer, Penetration Tester |
-| Automation | Next | Automation Governance Architect, Workflow Architect, MCP Builder |
-| Idea agent | Later | Idea Agent (new), Business Strategist, Trend Researcher ★ |
-| Marketing and analyst | Later | Growth Hacker, SEO Specialist ★, Content Creator ★, Analytics Reporter, Sellbird (optional) |
-| Social media | Later | Social Media Strategist, Instagram Curator, TikTok Strategist, Content Creator ★ |
-| Financial advisors | Later | Financial Analyst, Finance Tracker, Tax Strategist, Investment Researcher |
-| Lawyers | Later | Legal Document Review, Legal Compliance Checker, Data Privacy Officer |
+| Software developers | Ready | Software Architect, Backend Architect, Mobile App Builder (new), Code Reviewer |
+| Designers and animators | Ready | Brand Guardian, UI Designer ★, Image Prompt Engineer, Video Editor (new), Animator (new) |
+| Cyber security | Ready | AppSec Engineer, AI-Generated Code Auditor, Secrets & Credential Engineer, Security Tester (new) |
+| Automation | Ready | Automation Governance Architect, Automation Builder (new), MCP Builder |
+| Idea agent | Next | Idea Agent (new), Business Strategist, Trend Researcher ★ |
+| Marketing and analyst | Next | Growth Hacker, SEO Specialist ★, Content Creator ★, Analytics Reporter, Sellbird (optional) |
+| Social media | Next | Social Media Strategist, Instagram Curator, TikTok Strategist, Content Creator ★ |
+| Financial advisors | Next | Financial Analyst, Finance Tracker, Tax Strategist, Investment Researcher |
+| Lawyers | Next | Legal Document Review, Legal Compliance Checker, Data Privacy Officer |
 
 Finance and legal agents are not licensed professionals. Use them to understand and prepare, and see a real one before signing, filing taxes or investing serious money.
 
