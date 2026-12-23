@@ -1,17 +1,19 @@
 # Dashboard
 
 Stage: Launch
-State: Finished
-Updated: 2026-12-23 14:49 UTC
-Next: Nothing
+State: Active
+Updated: 2026-12-23 15:04 UTC
+Next: Try the new pages on your computer
 
 Working:
 - none
 
 Needs you:
-- none
+- 2026-12-23 | Do the new pages work on your computer?
 
 Done:
+- 2026-12-23 | Glass buttons and text boxes added
+- 2026-12-23 | Projects, Trends, Outreach and Operations merged in
 - 2026-12-23 | Works on your computer
 - 2026-12-23 | Tested and fixed
 - 2026-12-23 | Page built

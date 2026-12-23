@@ -15,6 +15,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 PLACEHOLDER = "__DASHBOARD_DATA__"
+PARTS = {"/*__PAGES_CSS__*/": "pages.css", "/*__PAGES_JS__*/": "pages.js"}
 STAGES = ("Idea", "Research", "Plan", "Build", "Test", "Launch")
 STATES = ("Active", "Paused", "Finished")
 TEAM_STATUSES = ("Ready", "Next", "Later")
@@ -197,6 +198,11 @@ def collect(root, now=None):
 
 def render(data):
     template = (HERE / "template.html").read_text(encoding="utf-8")
+    for mark, name in PARTS.items():
+        part = (HERE / name).read_text(encoding="utf-8")
+        if template.count(mark) != 1 or re.search(r"</(script|style)", part, re.I):
+            raise SystemExit(f"{name} cannot be placed in template.html.")
+        template = template.replace(mark, part)
     if template.count(PLACEHOLDER) != 1:
         raise SystemExit("template.html must contain the data placeholder exactly once.")
     return template.replace(PLACEHOLDER, json.dumps(data).replace("<", "\\u003c"))

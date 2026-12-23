@@ -6,3 +6,4 @@ __pycache__/
 .claude/settings.local.json
 .DS_Store
 dashboard.html
+my-hq-backup-*.json

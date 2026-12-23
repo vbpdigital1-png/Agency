@@ -32,6 +32,8 @@ python3 projects/dashboard/build.py
 
 The page itself is not saved to GitHub.
 
+Projects, Trends, Outreach and Operations save what you type in your browser, not in this repository. Use Chrome or Edge, and press **Save a backup** now and then. Keep backups out of this repository, because they hold client details. To test those pages: `node projects/dashboard/test_pages.js`.
+
 ## The safety check
 
 It asks before pushing, publishing, deleting, sending data, scanning a system, scheduling something, running an automation for real, opening password files, using Sellbird, or using a connected app for anything except reading. It needs Python 3; without it, those tools are blocked.

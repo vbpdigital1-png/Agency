@@ -1,0 +1,33 @@
+/* Projects, Trends, Outreach and Operations. build.py puts this inside template.html. */
+.pill.alt{background:var(--card);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}.pill.sm{min-height:36px;padding:0 14px;font-size:14px}
+.pill:disabled{opacity:.5;cursor:default}a.pill{text-decoration:none}.pill svg.i{width:17px;height:17px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.push{margin-left:auto}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{background:var(--card);border-radius:20px;min-height:38px;padding:0 14px;font-size:14px;display:inline-flex;align-items:center;gap:8px}.chip i{font-style:normal;color:var(--mut)}.chip[aria-pressed=true]{background:var(--on);color:var(--off)}.chip[aria-pressed=true] i{color:inherit;opacity:.8}
+.f{display:block;font-size:14px;color:var(--mut)}.f input,.f textarea,.f select,select.mini{width:100%;margin-top:5px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);padding:10px 14px;font:400 16px/1.4 Outfit,system-ui,sans-serif;display:block}
+.f textarea{resize:vertical;min-height:76px}select.mini{width:auto;margin:0;font-size:14px;padding:7px 10px}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;align-items:end}.wide{grid-column:1/-1}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}.tiles .card{padding:18px 20px;text-align:left}.tiles strong{font-size:30px;font-weight:500;line-height:1.1;display:block;margin:12px 0 4px}
+.split{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(280px,1fr);gap:26px;align-items:start}.split.even{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.col{display:flex;flex-direction:column;gap:12px}.col>.acts:last-child{margin-top:auto}
+.pick{display:block;width:100%;text-align:left}.pick[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--on)}
+.tick{display:flex;gap:10px;align-items:center;padding:8px 0;cursor:pointer}.tick input,.f input[type=checkbox]{width:20px;height:20px;flex:none;margin:0;accent-color:var(--on)}.tick input:checked+span{text-decoration:line-through;color:var(--mut)}
+.inset{background:var(--panel);border-radius:20px;padding:14px 16px}.warn{color:var(--red)}
+.scroll{overflow-x:auto}.scroll table{border-collapse:collapse;width:100%;min-width:560px}.scroll th,.scroll td{text-align:left;padding:11px 10px;border-top:1px solid var(--line);font-size:15px}.scroll th{font-weight:500;color:var(--mut);font-size:14px;border:0}.scroll .num{text-align:right;font-variant-numeric:tabular-nums}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--on);color:var(--off);border-radius:26px;padding:14px 22px;max-width:min(560px,92vw);z-index:9;box-shadow:0 6px 24px #0003}
+.link{color:inherit;text-underline-offset:3px}summary{cursor:pointer;font-weight:500;padding:4px 0}.pre{white-space:pre-wrap}.f select:focus-visible,.f input:focus-visible,.f textarea:focus-visible{outline:3px solid var(--blue)}
+@media(max-width:1080px){.split,.split.even{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.rail{overflow-x:auto;justify-content:flex-start}.rail button{flex:none;padding:0 8px}.grid2{grid-template-columns:minmax(0,1fr)}.push{margin-left:0}}
+/* Liquid glass buttons. The blur is only on the few that float over other things, so long lists stay quick. */
+:root{--gl:#ffffff9e;--gl2:#ffffff47;--rim:#ffffffe0;--edge:#17191c24;--drop:#17191c24;--ink-gl:#17191cd9;--ink-gl2:#3a4248d9}
+:root[data-theme=dark]{--gl:#ffffff30;--gl2:#ffffff12;--rim:#ffffff5c;--edge:#ffffff2e;--drop:#0007;--ink-gl:#ffffffed;--ink-gl2:#d5dfe4e6}
+.pill,.chip,.go,select.mini,.rail [aria-current] span,.toast{border:1px solid var(--edge);transition:transform .16s,box-shadow .16s,filter .16s}
+.pill.alt,.chip,.go,select.mini{background:radial-gradient(120% 90% at 25% 0,var(--rim),transparent 58%),linear-gradient(160deg,var(--gl),var(--gl2));color:var(--ink);box-shadow:inset 0 1px 1px var(--rim),inset 0 -5px 9px -6px var(--rim),0 4px 12px -4px var(--drop)}
+.pill:not(.alt),.chip[aria-pressed=true],.rail [aria-current] span{background:radial-gradient(110% 80% at 28% 0,#ffffff3d,transparent 55%),linear-gradient(160deg,var(--ink-gl2),var(--ink-gl))!important;color:var(--off);box-shadow:inset 0 1px 1px #ffffff8c,inset 0 -7px 11px -8px #ffffff80,0 6px 16px -6px var(--drop)}
+:root[data-theme=dark] select.mini option{background:#24292d}
+.pill:hover:not(:disabled),.chip:hover,.go:hover{transform:translateY(-1px);filter:brightness(1.06)}.go:hover{color:var(--ink)}.pill:active:not(:disabled),.chip:active,.go:active{transform:scale(.97)}
+.toast{background:linear-gradient(160deg,var(--ink-gl2),var(--ink-gl))}.toast,.rail [aria-current] span{-webkit-backdrop-filter:blur(14px) saturate(1.6);backdrop-filter:blur(14px) saturate(1.6)}
+@media(prefers-reduced-motion:reduce){.pill,.chip,.go{transition:none}.pill:hover:not(:disabled),.chip:hover,.go:hover,.pill:active:not(:disabled){transform:none}}
+@media(prefers-contrast:more),(forced-colors:active){.pill.alt,.chip,.go,select.mini{border-color:currentColor}}
+.tag.sun{background:var(--sun)}.tag.pink{background:var(--pink)}.tag.sky{background:var(--sky)}
+.scroll table{overflow-wrap:normal}.scroll .num{white-space:nowrap}.askbox{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:12px}.askbox .f{flex:1 1 260px}
