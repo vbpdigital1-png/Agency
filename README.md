@@ -1,18 +1,39 @@
-# Agency
+# My AI team
 
-Plan for running a marketing agency with AI agent teams, where people approve the work.
+A personal team of AI agents that runs in Claude Code. You talk to the Orchestrator, it gives the work to the right agents, and it asks you before anything important happens.
 
-- `index.html`: the plan, with a clickable dashboard mock-up. Download it and open it in a browser. All clients and numbers in the mock-up are sample data.
-- `team.txt`: the 27 agents the plan uses, for the [agency-agents](https://github.com/msitarzewski/agency-agents) installer.
+## Start
 
-## Install the agents
+Open this repository in Claude Code and say what you want, for example:
 
-Copy `team.txt` into a clone of agency-agents, then run this from that folder:
+- "Build me a one-page site for my photography."
+- "Compare the five best budgeting apps and tell me what people complain about."
+- "This page is broken on my phone. Find out why and fix it."
+- "What needs me?"
+
+Each project gets its own folder in `projects/`.
+
+## What's here
+
+| File | What it does |
+|---|---|
+| `CLAUDE.md` | The Orchestrator: how it picks agents, and what it must ask you first |
+| `.claude/agents/` | The 13 agents in the Planner, Researcher, Web and Tester teams |
+| `.claude/hooks/guard.py` | Asks you before risky actions, whatever an agent decides |
+| `docs/teams.md` | All 14 teams, and which are ready |
+
+## The safety check
+
+It asks before pushing, publishing, deleting, sending data, opening password files, using Sellbird, or using a connected app for anything except reading. It needs Python 3; without it, those tools are blocked.
+
+It is a strong safety net, not a perfect wall: a script can hide what it does. Don't connect bank or trading accounts to agents you leave unattended.
+
+After changing it, run:
 
 ```bash
-./scripts/install.sh --tool claude-code --agents-file team.txt
+python3 tests/test_guard.py
 ```
 
-17 of the 27 agents set no tool limits. Restrict them before connecting any client accounts.
+## Optional: Agent-Reach
 
-The plan also uses [Agent-Reach](https://github.com/Panniantong/Agent-Reach) for research and [Sellbird](https://github.com/ethanplusai/sellbird) for outreach.
+The Researcher works with normal web search. [Agent-Reach](https://github.com/Panniantong/Agent-Reach) adds YouTube transcripts, Reddit and more. Install it on your own computer, from that page only. Use a secondary account where it needs a login.
